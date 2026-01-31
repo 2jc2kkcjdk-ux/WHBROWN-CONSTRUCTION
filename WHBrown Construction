@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WHBrown Construction | Extensions • Renovations • Landscaping</title>
+  <meta name="description" content="WHBrown Construction - Extensions, Renovations and Landscaping. Quality workmanship, clear quotes, and reliable service. Call 07964 303168." />
+
+  <style>
+    :root{
+      --navy:#1f2a36;
+      --green:#5b7f2c;
+      --light:#f6f7f8;
+      --text:#222;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --border:#e5e7eb;
+      --accent:#f4b400;
+    }
+
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      color:var(--text);
+      background:#fff;
+      line-height:1.6;
+    }
+
+    /* Top bar */
+    .topbar{
+      background:var(--navy);
+      color:#fff;
+      padding:10px 16px;
+      font-size:14px;
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+    .topbar a{ color:#fff; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.3); }
+
+    /* Hero */
+    header{
+      background: radial-gradient(1200px 400px at 50% 0%, #2b3a4c 0%, var(--navy) 60%, #111923 100%);
+      color:#fff;
+      padding:56px 18px 44px;
+      text-align:center;
+    }
+    .logo{
+      width:min(420px, 92%);
+      height:auto;
+      display:block;
+      margin:0 auto 16px;
+    }
+    .headline{
+      font-size: clamp(22px, 3vw, 34px);
+      margin:0 0 10px;
+      font-weight:800;
+      letter-spacing:.3px;
+    }
+    .sub{
+      margin:0 auto 18px;
+      max-width:780px;
+      color:rgba(255,255,255,.92);
+      font-size:16px;
+    }
+    .pillbar{
+      margin:18px auto 0;
+      display:inline-flex;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:center;
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.12);
+      padding:10px 12px;
+      border-radius:999px;
+      font-weight:700;
+      letter-spacing:.6px;
+      text-transform:uppercase;
+      font-size:13px;
+    }
+    .pillbar span{ color:#fff; opacity:.95; }
+
+    .hero-actions{
+      margin-top:22px;
+      display:flex;
+      justify-content:center;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      display:inline-block;
+      padding:12px 18px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:800;
+      border:2px solid transparent;
+    }
+    .btn.call{ background:var(--accent); color:#000; }
+    .btn.email{ background:transparent; color:#fff; border-color:rgba(255,255,255,.55); }
+
+    /* Sections */
+    section{
+      padding:54px 18px;
+    }
+    .wrap{
+      max-width:1100px;
+      margin:0 auto;
+    }
+    h2{
+      margin:0 0 14px;
+      color:var(--navy);
+      font-size: clamp(20px, 2.2vw, 28px);
+    }
+    .lead{
+      margin:0 0 18px;
+      color:var(--muted);
+      max-width:850px;
+    }
+
+    /* Cards */
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap:16px;
+      margin-top:18px;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:14px;
+      padding:18px;
+      box-shadow: 0 8px 22px rgba(0,0,0,.05);
+    }
+    .card h3{ margin:0 0 8px; color:var(--navy); }
+    .card p{ margin:0; color:var(--text); }
+
+    .ticks{
+      margin:18px 0 0;
+      padding:0;
+      list-style:none;
+      display:grid;
+      gap:10px;
+      max-width:850px;
+    }
+    .ticks li{
+      background:var(--light);
+      border:1px solid var(--border);
+      padding:10px 12px;
+      border-radius:12px;
+    }
+
+    /* Gallery */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap:12px;
+      margin-top:18px;
+    }
+    .gallery a{
+      display:block;
+      border-radius:14px;
+      overflow:hidden;
+      border:1px solid var(--border);
+      background:#fff;
+      box-shadow: 0 8px 22px rgba(0,0,0,.05);
+    }
+    .gallery img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      display:block;
+    }
+    .caption{
+      padding:10px 12px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    /* CTA */
+    .cta{
+      background: linear-gradient(180deg, var(--navy), #111923);
+      color:#fff;
+      text-align:center;
+      padding:52px 18px;
+    }
+    .cta h2{ color:#fff; margin-bottom:10px; }
+    .cta p{ margin:0 auto 18px; max-width:780px; color:rgba(255,255,255,.9); }
+
+    /* Footer */
+    footer{
+      background:#0f141c;
+      color:rgba(255,255,255,.75);
+      padding:18px;
+      text-align:center;
+      font-size:14px;
+    }
+    footer a{ color:rgba(255,255,255,.9); text-decoration:none; border-bottom:1px solid rgba(255,255,255,.3); }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <span><strong>Call:</strong> <a href="tel:+447964303168">07964 303168</a></span>
+    <span><strong>Email:</strong> <a href="mailto:freddybrown2575@gmail.com">freddybrown2575@gmail.com</a></span>
+  </div>
+
+  <header>
+    <!-- Put your logo file in /images/logo.png -->
+    <img class="logo" src="images/logo.png" alt="WHBrown Construction logo" />
+
+    <h1 class="headline">Professional building work you can rely on</h1>
+    <p class="sub">
+      WHBrown Construction delivers high-quality workmanship with clear quotes, tidy sites and honest communication.
+      Covering small jobs through to full projects.
+    </p>
+
+    <div class="pillbar">
+      <span>Extensions</span>
+      <span>•</span>
+      <span>Renovations</span>
+      <span>•</span>
+      <span>Landscaping</span>
+    </div>
+
+    <div class="hero-actions">
+      <a class="btn call" href="tel:+447964303168">Call for a free estimate</a>
+      <a class="btn email" href="mailto:freddybrown2575@gmail.com">Email your project details</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="lead">
+        If you want a team that shows up, keeps you informed, and finishes to a high standard — you’re in the right place.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Extensions</h3>
+          <p>Single-storey and rear/side extensions, structural openings and brickwork — built properly, start to finish.</p>
+        </div>
+        <div class="card">
+          <h3>Renovations</h3>
+          <p>Full refurbishments, internal changes, kitchens/bathrooms, floors and finishes — clean, accurate work.</p>
+        </div>
+        <div class="card">
+          <h3>Landscaping</h3>
+          <p>Patios, steps, retaining walls, drainage and garden improvements — great lines, levels and detail.</p>
+        </div>
+      </div>
+
+      <ul class="ticks">
+        <li>✅ Clear, up-front quotes</li>
+        <li>✅ Reliable scheduling & communication</li>
+        <li>✅ Tidy, respectful workmanship</li>
+        <li>✅ Quality materials & attention to detail</li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="background: var(--light); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <h2>Recent work</h2>
+      <p class="lead">Real projects — extensions, brickwork, patios, roofing and interiors. (Tap a photo to view larger.)</p>
+
+      <!-- Put your images in /images/ and name them like this -->
+      <div class="gallery">
+        <a href="images/project1.jpg"><img src="images/project1.jpg" alt="Project photo 1"><div class="caption">Patio & levels</div></a>
+        <a href="images/project2.jpg"><img src="images/project2.jpg" alt="Project photo 2"><div class="caption">Patio lighting finish</div></a>
+        <a href="images/project3.jpg"><img src="images/project3.jpg" alt="Project photo 3"><div class="caption">Extension build</div></a>
+        <a href="images/project4.jpg"><img src="images/project4.jpg" alt="Project photo 4"><div class="caption">Timber porch</div></a>
+        <a href="images/project5.jpg"><img src="images/project5.jpg" alt="Project photo 5"><div class="caption">Garden steps & walling</div></a>
+        <a href="images/project6.jpg"><img src="images/project6.jpg" alt="Project photo 6"><div class="caption">Patio completion</div></a>
+        <a href="images/project7.jpg"><img src="images/project7.jpg" alt="Project photo 7"><div class="caption">Roofing work</div></a>
+        <a href="images/project8.jpg"><img src="images/project8.jpg" alt="Project photo 8"><div class="caption">Renovation interior</div></a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1) Tell us what you need</h3>
+          <p>Send photos, measurements (if you have them), and a quick description. We’ll book a visit if needed.</p>
+        </div>
+        <div class="card">
+          <h3>2) Clear quote & plan</h3>
+          <p>You’ll get a straight quote and an agreed start date. No vague “maybe next week”.</p>
+        </div>
+        <div class="card">
+          <h3>3) Build, update, finish</h3>
+          <p>We keep the site tidy, communicate throughout, and finish with clean edges and proper detail.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta">
+    <h2>Get a free estimate</h2>
+    <p>Call or email Freddy with your project details — we’ll get back to you quickly.</p>
+    <div class="hero-actions">
+      <a class="btn call" href="tel:+447964303168">Call: 07964 303168</a>
+      <a class="btn email" href="mailto:freddybrown2575@gmail.com">Email: freddybrown2575@gmail.com</a>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="card">
+        <p><strong>WHBrown Construction</strong></p>
+        <p><strong>Freddy Brown</strong></p>
+        <p><strong>Phone:</strong> <a href="tel:+447964303168">07964 303168</a></p>
+        <p><strong>Email:</strong> <a href="mailto:freddybrown2575@gmail.com">freddybrown2575@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 WHBrown Construction • <a href="tel:+447964303168">Call</a> • <a href="mailto:freddybrown2575@gmail.com">Email</a>
+  </footer>
+
+</body>
+</html>
